@@ -1,5 +1,8 @@
 # Next-Hour Household Electricity Forecasting with MLP, Vanilla RNN and LSTM
 
+Nama : Albert Mario Laurent
+NIM : 2802479281
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Alb138/household-power-forecasting-rnn-lstm/blob/main/household_power_forecasting.ipynb)
 
 *Deep Learning, Session 9: RNN and LSTM Practice (BINUS University)*
