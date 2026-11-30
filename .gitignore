@@ -1,0 +1,8 @@
+# Downloaded dataset (the notebook fetches it from UCI automatically)
+data/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/

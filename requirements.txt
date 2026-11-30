@@ -1,0 +1,6 @@
+# Google Colab already has all of these installed.
+tensorflow>=2.16
+numpy
+pandas
+matplotlib
+scikit-learn
